@@ -13,4 +13,4 @@ include_directories("include")
 set(TEST_SRCS src/{{project_name}}-example-test.cpp)
 
 add_executable({{project_name}}-example-test ${TEST_SRCS})
-target_link_libraries({{project_name}}-example-test Catch2::Catch2)
+target_link_libraries({{project_name}}-example-test Catch2::Catch2WithMain)
