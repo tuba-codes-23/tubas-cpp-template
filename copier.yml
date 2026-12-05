@@ -10,3 +10,8 @@ cmake_version:
 cxx_standard:
   type: int
   help: What is the expected cxx standard
+
+app_name:
+  type: str
+  help: What is the name of the app executable?
+  default: "{{ project_name }}"
