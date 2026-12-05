@@ -1,0 +1,12 @@
+# questions
+project_name:
+  type: str
+  help: What is your project name?
+
+cmake_version:
+  type: str
+  help: What is the cmake version number?
+
+cxx_standard:
+  type: int
+  help: What is the expected cxx standard
