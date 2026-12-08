@@ -6,11 +6,13 @@ set(CMAKE_CXX_STANDARD {{cxx_standard}})
 set(CMAKE_CXX_STANDARD_REQUIRED True)
 set(CMAKE_EXPORT_COMPILE_COMMANDS True)
 
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
-
 include_directories("app/include")
 include_directories("core/include")
 
-set(APP_SRCS app/src/{{app_name}}.cpp)
+add_library({{lib_name}} STATIC core/src/{{lib_name}}.cpp)
 
+set(APP_SRCS app/src/{{app_name}}.cpp)
 add_executable({{app_name}} ${APP_SRCS})
+target_link_libraries({{app_name}} PRIVATE {{lib_name}})
+
+add_subdirectory(testing)
